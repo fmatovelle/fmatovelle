@@ -1,122 +1,62 @@
-#  Hi there, I'm Federico Matovelle! 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img alt="Federico Matovelle — AI automations, LLM agents and WhatsApp bots with Node.js and TypeScript" src="assets/hero-light.svg" width="100%">
+</picture>
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00D4FF&center=true&vCenter=true&width=435&lines=Full+Stack+Developer;Python+%7C+JavaScript+%7C+React;Building+Amazing+Web+Experiences;From+Barcelona+with+%E2%9D%A4%EF%B8%8F" alt="Typing SVG" />
-</div>
-<div align="center">
-  <img src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</div>
+### Construyo automatizaciones con IA que trabajan solas.
 
-<br>
+Agentes con LLM, bots de WhatsApp y flujos que conectan APIs reales — en **Node.js y TypeScript**, desplegados en la nube y vigilados en producción.
+Entre **Barcelona** y **Quito**. Fundador de **[Prisma Branding](https://brandprisma.com)**.
 
-## 🚀 About Me
+<sub>🇬🇧 I build AI automations that run on their own: LLM agents, WhatsApp bots and API workflows in Node.js / TypeScript, shipped to production and monitored.</sub>
 
-🌟 **Passionate Full Stack Developer** from the beautiful city of **Barcelona, Spain**  
-🎯 I love crafting elegant solutions that bridge the gap between design and functionality  
-💡 Always exploring new technologies and building projects that make a difference  
-🌍 Currently working on innovative web applications that connect people and experiences  
+## Qué construyo
 
----
+- **Agentes de IA para atención al cliente** — responden por WhatsApp a cualquier hora, saben cuándo pasar a una persona y aprenden de las respuestas del equipo.
+- **Automatizaciones con LLM** — prompts con reglas verificadas en código, herramientas y datos reales (calendarios, pagos, CRMs).
+- **Integraciones** — WhatsApp Cloud API / Meta, Google Calendar, Stripe, webhooks, tareas programadas.
+- **Paneles y webs** — Next.js / React para que el cliente vea y controle lo que hace su bot.
 
-## 🛠️ Tech Stack
+## Proyectos
 
-<div align="center">
+**🤖 Asistente de IA para WhatsApp para negocios** · <sub>privado · en producción</sub><br>
+Responde a los clientes de un negocio en WhatsApp, gestiona citas con recordatorios y avisa al equipo de lo que necesita una persona. `TypeScript` `Node.js` `Firebase / GCP` `WhatsApp Cloud API` `LLM`
 
-### Frontend
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+**🧸 [DayCare](https://github.com/fmatovelle/DayCare)**<br>
+Plataforma de comunicación entre guarderías y familias: asistencia, timeline y roles. `NestJS` `Next.js` `React Native` `PostgreSQL`
 
-### Backend
-![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+**💳 [pasarela-de-pagos](https://github.com/fmatovelle/pasarela-de-pagos)**<br>
+Pasarela de pagos multi-proveedor con webhooks y panel de transacciones. `Node.js` `Express` `Stripe` `MongoDB`
 
-### Tools & More
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![VSCode](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
+**🎨 [Prisma Branding](https://github.com/fmatovelle/PrismaBrandingAgency)** · [brandprisma.com](https://brandprisma.com)<br>
+Web de la agencia: marca, webs y automatizaciones para negocios. `JavaScript`
 
-</div>
+## Stack
 
----
+![Node.js](https://img.shields.io/badge/Node.js-0a0c10?style=flat-square&logo=nodedotjs&logoColor=2ef2b3)
+![TypeScript](https://img.shields.io/badge/TypeScript-0a0c10?style=flat-square&logo=typescript&logoColor=2ef2b3)
+![LLM APIs](https://img.shields.io/badge/LLM_APIs-0a0c10?style=flat-square&logo=openai&logoColor=2ef2b3)
+![WhatsApp Cloud API](https://img.shields.io/badge/WhatsApp_Cloud_API-0a0c10?style=flat-square&logo=whatsapp&logoColor=2ef2b3)
+![Meta Graph API](https://img.shields.io/badge/Meta_Graph_API-0a0c10?style=flat-square&logo=meta&logoColor=2ef2b3)
+![Firebase](https://img.shields.io/badge/Firebase-0a0c10?style=flat-square&logo=firebase&logoColor=2ef2b3)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-0a0c10?style=flat-square&logo=googlecloud&logoColor=2ef2b3)
+![Next.js](https://img.shields.io/badge/Next.js-0a0c10?style=flat-square&logo=nextdotjs&logoColor=2ef2b3)
+![React](https://img.shields.io/badge/React-0a0c10?style=flat-square&logo=react&logoColor=2ef2b3)
+![Stripe](https://img.shields.io/badge/Stripe-0a0c10?style=flat-square&logo=stripe&logoColor=2ef2b3)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0a0c10?style=flat-square&logo=githubactions&logoColor=2ef2b3)
+![Python](https://img.shields.io/badge/Python-0a0c10?style=flat-square&logo=python&logoColor=2ef2b3)
 
-## 🎯 Featured Projects
+## Actividad
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fmatovelle/fmatovelle/output/circuit-grid-dark.svg">
+  <img alt="Contribuciones del último año dibujadas como una placa de circuito" src="https://raw.githubusercontent.com/fmatovelle/fmatovelle/output/circuit-grid-light.svg" width="100%">
+</picture>
 
-### 🏡 [RuralExperience](https://github.com/fmatovelle/RuralExperience)
-**Vacation rental platform for unique rural stays**
-> Connecting travelers with authentic rural accommodations across Spain, Portugal, and France. Built with modern web technologies to create seamless booking experiences.
+<sub>Generado cada día por una GitHub Action propia ([`circuit-grid.mjs`](.github/scripts/circuit-grid.mjs)): cada día con commits es un nodo y las pistas los conectan en orden.</sub>
 
-**Tech:** `JavaScript` `HTML` `CSS` `Web APIs`
+## Contacto
 
----
-
-### ⭐ [StarWarsBlog](https://github.com/fmatovelle/StarWarsBlog)  
-**Interactive Star Wars universe blog**
-> Explore the galaxy far, far away with this immersive blog featuring Star Wars content, character profiles, and universe details.
-
-**Tech:** `JavaScript` `React` `API Integration`
-
----
-
-### 🧶 [BubiCrochet](https://github.com/fmatovelle/BubiCrochet)
-**Creative crochet showcase website**
-> Beautiful presentation of handcrafted crochet work with modern web design principles.
-
-**Tech:** `HTML` `CSS` `Responsive Design`
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=fmatovelle&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fmatovelle&layout=compact&langs_count=7&theme=radical&hide_border=true"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=fmatovelle&theme=radical&hide_border=true" alt="GitHub Streak" />
-</div>
-
----
-
-## 🤝 Let's Connect!
-
-<div align="center">
-
-📧 **Email:** [fmatovelle1@gmail.com](mailto:fmatovelle1@gmail.com)  
-💼 **LinkedIn:** [linkedin.com/in/fmatovelle](https://www.linkedin.com/in/fmatovelle/)  
-📍 **Location:** Barcelona, Spain  
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fmatovelle/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fmatovelle1@gmail.com)
-
-</div>
-
----
-
-## 💭 Fun Facts
-
-🎨 I believe great code is like art - it should be both functional and beautiful  
-☕ Powered by coffee and curiosity  
-🏖️ When I'm not coding, you can find me exploring the Mediterranean coast  
-🌱 Always learning, always growing, always coding  
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=fmatovelle&color=blueviolet&style=for-the-badge&label=Profile+Views" alt="Profile views" />
-  
-  **Thanks for stopping by! Let's build something amazing together! 🚀**
-</div>
-
----
-
-⭐️ From [fmatovelle](https://github.com/fmatovelle)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-fmatovelle-1d232c?style=flat-square&logo=linkedin&logoColor=2ef2b3&labelColor=0a0c10)](https://www.linkedin.com/in/fmatovelle/)
+[![Email](https://img.shields.io/badge/Email-fmatovelle1%40gmail.com-1d232c?style=flat-square&logo=gmail&logoColor=2ef2b3&labelColor=0a0c10)](mailto:fmatovelle1@gmail.com)
+[![Web](https://img.shields.io/badge/Web-brandprisma.com-1d232c?style=flat-square&logo=googlechrome&logoColor=2ef2b3&labelColor=0a0c10)](https://brandprisma.com)
