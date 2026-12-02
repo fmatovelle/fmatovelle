@@ -25,11 +25,11 @@ Responde a los clientes de un negocio en WhatsApp, gestiona citas con recordator
 **🧸 [DayCare](https://github.com/fmatovelle/DayCare)**<br>
 Plataforma de comunicación entre guarderías y familias: asistencia, timeline y roles. `NestJS` `Next.js` `React Native` `PostgreSQL`
 
-**💳 [pasarela-de-pagos](https://github.com/fmatovelle/pasarela-de-pagos)**<br>
-Pasarela de pagos multi-proveedor con webhooks y panel de transacciones. `Node.js` `Express` `Stripe` `MongoDB`
-
 **🎨 [Prisma Branding](https://github.com/fmatovelle/PrismaBrandingAgency)** · [brandprisma.com](https://brandprisma.com)<br>
 Web de la agencia: marca, webs y automatizaciones para negocios. `JavaScript`
+
+**🌐 [Portfolio](https://github.com/fmatovelle/federicomatovelle-portfolio)** · [federicomatovelle.com](https://federicomatovelle.com)<br>
+Mi web personal, hecha con `Next.js` y `TypeScript`.
 
 ## Stack
 
